@@ -1,52 +1,82 @@
-## Hi there 👋
-
-<!--
-**bhaskarsingh696/bhaskarsingh696** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
---><h1 align="center">Hi 👋, I'm Bhaskar Singh</h1>
-<h3 align="center">CSE Student | Backend Engineering | Python | Node.js | AI | DSA.|</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bhaskar696&label=Profile%20views&color=0e75b6&style=flat" alt="bhaskar696" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bhaskar696" alt="bhaskar696" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/bhaskar696" target="blank"><img src="https://img.shields.io/twitter/follow/bhaskar696?logo=twitter&style=for-the-badge" alt="bhaskar696" /></a> </p>
-
-- 🔭 I’m currently working on [KINORA](https://github.com/bhaskarsingh696/kinora)
-
-- 🌱 I’m currently learning **Backend Engineering, Python, FastAPI, AI/ML, LLMs, System Design & Claude Technologies**
-
-- 👯 I’m looking to collaborate on [open Source, backend & AI project](https://github.com/bhaskarsingh696)
-
-- 🤝 I’m looking for help with **AI Engineering, System Design & Scalable Backend Architecture**
-
-- 💬 Ask me about **Backend Development , javaScript, Python, Node.js, REST APIs, AI , DSA & problem solving**
-
-- 📫 How to reach me **bhaskar.singh.0024@gmail.com**
-
-- ⚡ Fun fact **read article that other Engineer**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/bhaskar696" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="bhaskar696" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bhaskar696&show_icons=true&locale=en&layout=compact" alt="bhaskar696" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bhaskar696&show_icons=true&locale=en" alt="bhaskar696" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=bhaskar696&" alt="bhaskar696" /></p>
-
+<!-- Profile README for @bhaskarsingh696 --><div align="center">
+  <h1>Hey, I'm Bhaskar Singh 👋</h1>
+  <h3>Computer Science Student · Backend Engineering · AI/ML</h3>
+  <p>Building useful software, reliable APIs, and AI-powered products.</p>  <p>
+    <a href="https://github.com/bhaskarsingh696">
+      <img src="https://img.shields.io/badge/GitHub-bhaskarsingh696-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    </a>
+    <a href="mailto:bhaskar.singh.0024@gmail.com">
+      <img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Bhaskar" />
+    </a>
+    <a href="https://twitter.com/bhaskar696">
+      <img src="https://img.shields.io/badge/X-Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="X profile" />
+    </a>
+  </p>  <img src="https://komarev.com/ghpvc/?username=bhaskarsingh696&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+</div>👨‍💻 About me
+- 🎓 Computer Science and Engineering student at IILM University.
+- 🔭 Currently building KINORA, an AI-powered platform focused on meaningful human connections and shared experiences.
+- 🌱 Learning and exploring Python, FastAPI, Node.js, backend architecture, databases, AI/ML, LLM applications, and system design.
+- 🤝 Interested in collaborating on open-source, backend, and AI projects.
+- 💬 Happy to discuss Python, JavaScript, Node.js, REST APIs, backend development, and DSA.
+- 📖 Outside coding, I enjoy reading engineering articles and learning how software systems work.
+- 📫 Reach me at bhaskar.singh.0024@gmail.com.
+🚀 Featured project
+<table>
+  <tr>
+    <td width="100%">
+      <h3><a href="https://github.com/bhaskarsingh696/kinora">KINORA</a></h3>
+      <p>An AI-powered platform designed to help people build meaningful connections through discovery and shared experiences.</p>
+      <p><strong>Focus:</strong> Product engineering · AI-powered discovery · Human connection</p>
+      <a href="https://github.com/bhaskarsingh696/kinora">Explore repository →</a>
+    </td>
+  </tr>
+</table><p align="center">
+  <a href="https://github.com/bhaskarsingh696?tab=repositories"><strong>Explore all my repositories →</strong></a>
+</p>🧰 Tech stack
+<p align="center">
+  <strong>Languages</strong><br />
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts&perline=5" alt="C++, Java, Python, JavaScript and TypeScript" />
+</p><p align="center">
+  <strong>Backend, databases & frameworks</strong><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,react,mongodb,mysql,postgres,redis&perline=9" alt="Node.js, Express, FastAPI, Flask, React, MongoDB, MySQL, PostgreSQL and Redis" />
+</p><p align="center">
+  <strong>Tools & platforms</strong><br />
+  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,figma,gcp&perline=7" alt="Docker, Git, GitHub, Linux, Postman, Figma and Google Cloud" />
+</p>📊 GitHub analytics
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/overview.dark.svg" />
+    <img src="./assets/overview.light.svg" alt="GitHub overview: repositories, stars, contributions, followers, pull requests and issues" width="100%" />
+  </picture>
+</p>🔥 Contributions & streak
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/contributions.dark.svg" />
+    <img src="./assets/contributions.light.svg" alt="Contribution calendar with current and longest GitHub contribution streak" width="100%" />
+  </picture>
+</p>📅 Contribution history
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/lifetime.dark.svg" />
+    <img src="./assets/lifetime.light.svg" alt="GitHub contribution history by year" width="100%" />
+  </picture>
+</p>⏱️ Commit activity
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cadence.dark.svg" />
+    <img src="./assets/cadence.light.svg" alt="Commit activity by weekday and hour" width="100%" />
+  </picture>
+</p>🗂️ Repositories & languages
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repositories.dark.svg" />
+    <img src="./assets/repositories.light.svg" alt="Repositories ranked by recent commit activity" width="100%" />
+  </picture>
+</p><p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.dark.svg" />
+    <img src="./assets/languages.light.svg" alt="Programming language breakdown across public repositories" width="100%" />
+  </picture>
+</p><div align="center">
+  <p><strong>Thanks for stopping by! Let's build something meaningful. ✨</strong></p>
+</div>
