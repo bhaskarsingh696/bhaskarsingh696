@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="122" viewBox="0 0 846 122" role="img" aria-label="Contributions &amp; streak placeholder">
+  <rect x="1" y="1" width="844" height="120" rx="12" fill="#0d1117" stroke="#30363d" />
+  <text x="28" y="43" fill="#e6edf3" font-family="Arial, sans-serif" font-size="20" font-weight="700">Contributions &amp; streak</text>
+  <text x="28" y="70" fill="#8b949e" font-family="Arial, sans-serif" font-size="13">Current streak · Longest streak · Isometric contribution calendar</text>
+  <text x="28" y="98" fill="#8b949e" font-family="Arial, sans-serif" font-size="12">Run the “Refresh profile analytics” workflow in the Actions tab to generate this card.</text>
+</svg>

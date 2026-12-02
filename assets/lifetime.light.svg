@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="122" viewBox="0 0 846 122" role="img" aria-label="Contribution history placeholder">
+  <rect x="1" y="1" width="844" height="120" rx="12" fill="#ffffff" stroke="#d0d7de" />
+  <text x="28" y="43" fill="#24292f" font-family="Arial, sans-serif" font-size="20" font-weight="700">Contribution history</text>
+  <text x="28" y="70" fill="#57606a" font-family="Arial, sans-serif" font-size="13">Year-by-year contribution activity</text>
+  <text x="28" y="98" fill="#57606a" font-family="Arial, sans-serif" font-size="12">Run the “Refresh profile analytics” workflow in the Actions tab to generate this card.</text>
+</svg>
